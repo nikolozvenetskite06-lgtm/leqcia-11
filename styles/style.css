@@ -99,3 +99,101 @@ header > p {
     gap: 100px;
     padding: 40px 0;
 }
+
+/* Footer Styles */
+.footer {
+    background: #000000;
+    border-top: 3px solid #00bfff;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.8fr 1fr 1fr 1fr;
+    gap: 30px;
+    color: #ffffff;
+}
+
+.footer-col h3,
+.footer-col h4 {
+    color: #ffffff;
+    margin-bottom: 12px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.footer-col h3 {
+    font-size: 16px;
+}
+
+.footer-col > p {
+    color: #b0b0b0;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col a {
+    color: #5b8dd9;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.social-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.social-icon.fb {
+    background: #1877f2;
+}
+
+.social-icon.tw {
+    background: #1da1f2;
+}
+
+.social-icon.gp {
+    background: #db4437;
+}
+
+@media (max-width: 900px) {
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+}
