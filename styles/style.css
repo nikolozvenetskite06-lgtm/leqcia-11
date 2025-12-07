@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}header {
+    padding: 0px 0px 0px 100px;
+}
+header > p {
+    color: #5863E3;
+}
+.active {
+    display: flex;
+    padding: 0 100px;
+    justify-content: center;
+    gap: 20px;
+}
+.active > textarea {
+    flex: 2;
+    background-color: #F8F8F8;
+    padding: 20px;
+    border: 2px solid #b9b9b9;
+    resize: none;
+    color: #606060;
+}
+.helping {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.helping > input {
+    margin-bottom: 20px;
+    height: 59px;
+    background-color: #F8F8F8;
+    padding: 20px;
+    border: 2px solid #b9b9b9;
+    color: #606060;
+}
+
+.card img {
+	
+	border-top-left-radius: 5px;
+	border-top-right-radius: 5px;
+}
+    .card .photo {
+	position: relative;
+}
+.card h6 {
+	font-size: 10px;
+	font-weight: 700;
+	color: #8A8787;
+	margin-bottom: 15px;
+}
+.cards {}
